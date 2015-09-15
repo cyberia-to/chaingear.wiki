@@ -1,10 +1,11 @@
 ### Contents of the .toml file
-- [Basic info](https://github.com/cyberFund/chaingear/wiki/basic-info)
-- [Token](https://github.com/cyberFund/chaingear/wiki/token)
+- [Basic info](https://github.com/cyberFund/chaingear/wiki/Basic-info)
+- [Token](https://github.com/cyberFund/chaingear/wiki/Token)
 - [Consensus](https://github.com/cyberFund/chaingear/wiki/consensus)
 - [Descriptions](https://github.com/cyberFund/chaingear/wiki/descriptions)
 - [Aliases](https://github.com/cyberFund/chaingear/wiki/aliases)
 - [Specs](https://github.com/cyberFund/chaingear/wiki/specs)
 - [Events](https://github.com/cyberFund/chaingear/wiki/events)
 - [Ratings](https://github.com/cyberFund/chaingear/wiki/ratings)
+- [Crowdfundings](https://github.com/cyberFund/chaingear/wiki/Crowdfundings)
 - [Links](https://github.com/cyberFund/chaingear/wiki/links)
