@@ -7,5 +7,5 @@
 - [Specs](https://github.com/cyberFund/chaingear/wiki/specs)
 - [Events](https://github.com/cyberFund/chaingear/wiki/events)
 - [Ratings](https://github.com/cyberFund/chaingear/wiki/ratings)
-- [Crowdfundings](https://github.com/cyberFund/chaingear/wiki/Crowdfundings)
+- [Crowdsales](https://github.com/cyberFund/chaingear/wiki/Crowdsales)
 - [Links](https://github.com/cyberFund/chaingear/wiki/links)
